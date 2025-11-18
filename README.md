@@ -55,19 +55,3 @@ gcc -Wall -Wextra -std=c11 *.c -o demo && ./demo
 
 Open `data/sample-telemetry.jsonl` to inspect representative console output. This is
 useful when validating your hardware wiring or cloud logging pipeline.
-
-## Additional Notes (Legacy Content)
-
-# Wireless Control Mastery: DTMF & PIC Microcontroller
-
-- Course: Wireless Control Mastery: DTMF & PIC Microcontroller
-- Author: Ashraf S A AlMadhoun
-- Link: https://www.udemy.com/course/pic-dtmf-picmicrocontroller-control-anything-anywhere/?couponCode=JULYMAXDICOUNT
-
-## Overview
-
-Use DTMF tones to remotely control devices via PIC microcontroller decoding.
-
-## Purchase With Discount
-
-Enroll using the link above to get a discounted price and master remote control.
